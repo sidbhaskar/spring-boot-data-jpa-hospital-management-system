@@ -11,4 +11,25 @@ public class AppConfig {
     public ModelMapper modelMapper() {
         return new ModelMapper();
     }
+
+//    @Bean
+//    UserDetailsService userDetailsService() {
+//        UserDetails user1 = User.withUsername("admin")
+//                .password(passwordEncoder().encode("userpass1"))
+//                .roles("ADMIN")
+//                .build();
+//
+//        UserDetails user2 = User.withUsername("patient")
+//                .password(passwordEncoder().encode("userpass2"))
+//                .roles("PATIENT")
+//                .build();
+//
+//        return new InMemoryUserDetailsManager(user1, user2);
+//    }
+//
+//    @Bean
+//    public PasswordEncoder passwordEncoder() {
+//        return new BCryptPasswordEncoder();
+//    }
+
 }
